@@ -8,7 +8,7 @@ ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "assets/img/og-cover.jpg"
 W, H = 1200, 630
 
-photo = Image.open(ROOT / "assets/img/photos/hero-wind.webp").convert("RGB")
+photo = Image.open(ROOT / "assets/img/photos/hero-water.webp").convert("RGB")
 # cover-crop around the horizon and turbines
 scale = max(W / photo.width, H / photo.height)
 resized = photo.resize((round(photo.width * scale), round(photo.height * scale)), Image.LANCZOS)
@@ -70,11 +70,11 @@ sans = load_font(
     20,
 )
 
-line1 = "Kiến tạo hạ tầng xanh"
+line1 = "Chuyên sâu xử lý nước thải"
 line2 = "cho tương lai Việt Nam."
 draw.text((64, 300), line1, font=serif, fill=(245, 241, 232))
 draw.text((64, 372), line2, font=serif, fill=(214, 164, 127))
-draw.text((64, 540), "BN ENVIRONMENTAL SOLUTIONS  ·  GIẢI PHÁP MÔI TRƯỜNG & NĂNG LƯỢNG BỀN VỮNG", font=sans, fill=(245, 241, 232))
+draw.text((64, 540), "BN ENVIRONMENTAL SOLUTIONS  ·  CHUYÊN SÂU XỬ LÝ NƯỚC THẢI", font=sans, fill=(245, 241, 232))
 
 cover.save(OUT, "JPEG", quality=86, optimize=True, progressive=True)
 print("saved", OUT.relative_to(ROOT), OUT.stat().st_size, "bytes")

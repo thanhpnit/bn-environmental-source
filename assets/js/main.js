@@ -482,7 +482,7 @@
 
   if (contactForm) {
     var statusBox = $('[data-form-status]', contactForm);
-    var CONTACT_EMAIL = 'info@bnenvironmental.vn';
+    var CONTACT_EMAIL = 'moitruongbaongoc.ltd@gmail.com';
     var emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 
     var fields = {

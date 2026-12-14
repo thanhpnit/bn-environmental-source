@@ -33,7 +33,7 @@ CONTACT = {
     "address": "Số 8 – NO6A, Khu đô thị mới Dịch Vọng, Phường Dịch Vọng, Quận Cầu Giấy, TP Hà Nội",
     "phone": "024 6294 3999",
     "phone_href": "tel:02462943999",
-    "email": "info@bnenvironmental.vn",
+    "email": "moitruongbaongoc.ltd@gmail.com",
     "hours": "Thứ Hai – Thứ Sáu, 08:00 – 17:30",
     "facebook": "https://www.facebook.com/ITGreenvn-167262690099731/",
 }
@@ -148,7 +148,7 @@ def render_header(active: str) -> str:
     return f'''<header class="site-header" data-header>
   <div class="topbar">
     <div class="container topbar__inner">
-      <p class="topbar__note">Giải pháp môi trường &amp; năng lượng bền vững</p>
+      <p class="topbar__note">Chuyên sâu xử lý nước thải</p>
       <div class="topbar__links">
         <a href="{CONTACT["phone_href"]}">{icon("phone")}<span>{CONTACT["phone"]}</span></a>
         <a href="mailto:{CONTACT["email"]}">{icon("mail")}<span>{CONTACT["email"]}</span></a>
@@ -400,10 +400,10 @@ PAGES = [
         "src": "index.html",
         "nav": "home",
         "body_class": "page-home",
-        "title": "BN Environmental Solutions — Giải pháp môi trường & năng lượng bền vững",
-        "description": "BN Environmental Solutions đầu tư, xây dựng và vận hành hạ tầng môi trường: điện - năng lượng, xử lý rác thải, nước & nước thải, truyền thông. 19 tỉnh thành, 20+ dự án.",
-        "og_image": "assets/img/photos/hero-wind.webp",
-        "preload": '<link rel="preload" as="image" href="assets/img/photos/hero-wind.webp" fetchpriority="high">',
+        "title": "BN Environmental Solutions — Chuyên sâu xử lý nước thải",
+        "description": "BN Environmental Solutions tư vấn, thiết kế, thi công và vận hành hệ thống xử lý nước thải công nghiệp, sinh hoạt, y tế đạt QCVN 40:2025/BTNMT và QCVN 14:2025/BTNMT. 45+ công trình, 19 tỉnh thành.",
+        "og_image": "assets/img/photos/hero-water.webp",
+        "preload": '<link rel="preload" as="image" href="assets/img/photos/hero-water.webp" fetchpriority="high">',
         "structured": True,
     },
     {
@@ -411,8 +411,8 @@ PAGES = [
         "src": "gioi-thieu.html",
         "nav": "gioi-thieu",
         "body_class": "page-about",
-        "title": "Giới thiệu | BN Environmental Solutions",
-        "description": "Tìm hiểu về BN Environmental Solutions: câu chuyện, tầm nhìn, sứ mệnh và quy trình triển khai dự án hạ tầng môi trường, năng lượng bền vững.",
+        "title": "Giới thiệu | BN Environmental Solutions — Xử lý nước thải",
+        "description": "Tìm hiểu về BN Environmental Solutions: câu chuyện, tầm nhìn, sứ mệnh và quy trình triển khai hệ thống xử lý nước thải từ khảo sát đến vận hành ổn định.",
         "og_image": "assets/img/photos/about-drafting.webp",
         "preload": "",
     },
@@ -421,9 +421,9 @@ PAGES = [
         "src": "du-an.html",
         "nav": "du-an",
         "body_class": "page-projects",
-        "title": "Dự án | BN Environmental Solutions",
-        "description": "Các dự án tiêu biểu của BN Environmental Solutions: điện gió, điện mặt trời, lò đốt rác BD-ANPHA, nhà máy điện rác và hạ tầng nước.",
-        "og_image": "assets/img/photos/proj-omon.webp",
+        "title": "Dự án xử lý nước thải | BN Environmental Solutions",
+        "description": "Các dự án xử lý nước thải tiêu biểu của BN Environmental Solutions: khu công nghiệp, đô thị, bệnh viện, thủy sản, dệt nhuộm, giấy, chăn nuôi và tái sử dụng nước.",
+        "og_image": "assets/img/photos/proj-kcn-dong-nai.webp",
         "preload": "",
     },
     {
@@ -431,8 +431,8 @@ PAGES = [
         "src": "tac-dong.html",
         "nav": "tac-dong",
         "body_class": "page-impact",
-        "title": "Tác động | BN Environmental Solutions",
-        "description": "Vốn đầu tư, tiếp cận hạ tầng, việc làm và môi trường — bốn thước đo tác động của các dự án BN Environmental Solutions tại Việt Nam.",
+        "title": "Tác động | BN Environmental Solutions — Xử lý nước thải",
+        "description": "Vốn đầu tư, số người được phục vụ, việc làm và chất lượng nguồn nước — bốn thước đo tác động của các hệ thống xử lý nước thải BN Environmental Solutions.",
         "og_image": "assets/img/photos/impact-forest.webp",
         "preload": "",
     },
@@ -441,9 +441,9 @@ PAGES = [
         "src": "tin-tuc.html",
         "nav": "tin-tuc",
         "body_class": "page-news",
-        "title": "Tin tức | BN Environmental Solutions",
-        "description": "Tin dự án và tin tức chung về hoạt động của BN Environmental Solutions: hội thảo công nghệ, vận hành lò đốt rác, hợp tác đầu tư.",
-        "og_image": "assets/img/photos/news-solar.webp",
+        "title": "Tin tức xử lý nước thải | BN Environmental Solutions",
+        "description": "Tin dự án và tin tức chung về xử lý nước thải: QCVN 40:2025/BTNMT, công nghệ AAO, MBBR, UASB, MBR, vận hành trạm và quan trắc tự động.",
+        "og_image": "assets/img/photos/proj-kcn-dong-nai.webp",
         "preload": "",
     },
     {
@@ -451,8 +451,8 @@ PAGES = [
         "src": "tuyen-dung.html",
         "nav": "tuyen-dung",
         "body_class": "page-careers",
-        "title": "Tuyển dụng | BN Environmental Solutions",
-        "description": "Cơ hội nghề nghiệp tại BN Environmental Solutions: kỹ sư vận hành lò đốt, kỹ sư điện năng lượng tái tạo, chuyên viên phát triển dự án, kỹ sư môi trường.",
+        "title": "Tuyển dụng | BN Environmental Solutions — Xử lý nước thải",
+        "description": "Cơ hội nghề nghiệp ngành xử lý nước thải tại BN Environmental Solutions: kỹ sư vận hành, kỹ sư thiết kế công nghệ nước thải, QA/QC quan trắc, kỹ sư cơ điện.",
         "og_image": "assets/img/photos/careers-team.webp",
         "preload": "",
     },
@@ -461,8 +461,8 @@ PAGES = [
         "src": "doi-tac.html",
         "nav": "doi-tac",
         "body_class": "page-partners",
-        "title": "Đối tác | BN Environmental Solutions",
-        "description": "Các hình thức hợp tác cùng BN Environmental Solutions: đối tác công nghệ, đối tác đầu tư và đối tác địa phương.",
+        "title": "Đối tác & công nghệ | BN Environmental Solutions",
+        "description": "Nền tảng công nghệ xử lý nước thải và các hình thức hợp tác cùng BN Environmental Solutions: tổng thầu EPC, O&M trọn gói, chuyển giao công nghệ, đồng đầu tư.",
         "og_image": "assets/img/photos/proj-partner.webp",
         "preload": "",
     },
@@ -471,12 +471,88 @@ PAGES = [
         "src": "lien-he.html",
         "nav": "lien-he",
         "body_class": "page-contact",
-        "title": "Liên hệ | BN Environmental Solutions",
-        "description": "Liên hệ BN Environmental Solutions — Số 8 NO6A, Khu đô thị mới Dịch Vọng, Cầu Giấy, Hà Nội. Hotline 024 6294 3999, email info@bnenvironmental.vn.",
-        "og_image": "assets/img/photos/hero-wind.webp",
+        "title": "Liên hệ | BN Environmental Solutions — Xử lý nước thải",
+        "description": "Liên hệ BN Environmental Solutions — Số 8 NO6A, Khu đô thị mới Dịch Vọng, Cầu Giấy, Hà Nội. Hotline 024 6294 3999, email moitruongbaongoc.ltd@gmail.com.",
+        "og_image": "assets/img/photos/hero-water.webp",
+        "preload": "",
+    },
+    {
+        "out": "nguon-anh.html",
+        "src": "nguon-anh.html",
+        "nav": "",
+        "body_class": "page-credits",
+        "title": "Nguồn ảnh & bản quyền | BN Environmental Solutions",
+        "description": "Nguồn ảnh, giấy phép và bản quyền của các hình ảnh, bản đồ, font chữ được sử dụng trên website BN Environmental Solutions.",
+        "og_image": "assets/img/photos/og-cover.jpg",
         "preload": "",
     },
 ]
+
+CREDITS_USAGE = {
+    "hero-digesters": "hero-water.webp (và ảnh chia sẻ og-cover.jpg)",
+    "aerial-tanks-blue-plains": "proj-kcn-dong-nai.webp",
+    "aeration-newtown-creek": "proj-thuy-san-soc-trang.webp",
+    "clarifier-alcosan": "proj-do-thi-can-tho.webp",
+    "aerial-plant-bengaluru": "proj-chan-nuoi-binh-duong.webp",
+    "digester-eggs": "proj-giay-binh-thuan.webp",
+    "clarifier-cbu": "sector-sinh-hoat.webp",
+    "lab-settleometer": "proj-benh-vien-hai-phong.webp",
+    "plant-aerial-basins": "proj-kcn-quang-nam.webp",
+    "walkway-basin": "proj-cai-tao-ha-noi.webp",
+    "aeration-basin-usda": "sector-cong-nghiep.webp",
+    "belt-press-a": "proj-det-nhuom-tra-vinh.webp",
+    "belt-press-b": "proj-thuc-pham-da-nang.webp",
+    "control-room-koblach": "proj-quan-trac-bac-lieu.webp",
+}
+
+UNSPLASH_ASSETS = {
+    "about-engineer.webp": "photo-1581093588401-fbb62a02f120",
+    "sector-van-hanh.webp (từ about-engineer)": "photo-1581093588401-fbb62a02f120",
+    "about-drafting.webp": "photo-1581092160562-40aa08e78837",
+    "sector-tu-van.webp (từ about-drafting)": "photo-1581092160562-40aa08e78837",
+    "careers-team.webp": "photo-1556761175-b413da4baf72",
+    "cta-hills.webp": "photo-1470071459604-3b5ec3a7fe05",
+    "impact-forest.webp": "photo-1441974231531-c6227db76b6e",
+    "proj-media.webp": "photo-1519452575417-564c1401ecc0",
+    "proj-partner.webp": "photo-1600880292203-757bb62b4baf",
+    "sector-water.webp": "photo-1504893524553-b855bce32c67",
+    "sector-y-te.webp (từ ảnh phòng lab)": "photo-1581094271901-8022df4466f9",
+    "proj-tai-su-dung-tphcm.webp (từ ảnh ly nước)": "photo-1548839140-29a749e1cf4d",
+}
+
+
+def credits_commons() -> str:
+    credits = json.loads((ROOT / "tools/source/water/credits_water.json").read_text(encoding="utf-8"))
+    items = []
+    for key, usage in CREDITS_USAGE.items():
+        c = credits[key]
+        license_html = e(c["license"])
+        if c.get("license_url"):
+            license_html = f'<a href="{e(c["license_url"])}" target="_blank" rel="noopener">{license_html}</a>'
+        author = c.get("author") or "Không rõ tác giả"
+        items.append(
+            '<article class="credit-item">'
+            f'<div><h3>{e(usage)}</h3>'
+            f'<p><a href="{e(c["source"])}" target="_blank" rel="noopener">{e(c["title"])}</a> — {e(author)}</p></div>'
+            f'<div class="credit-meta">{license_html}</div>'
+            "</article>"
+        )
+    return "\n".join(items)
+
+
+def credits_unsplash() -> str:
+    items = []
+    for usage, photo_id in UNSPLASH_ASSETS.items():
+        url = f"https://unsplash.com/photos/{photo_id}"
+        items.append(
+            '<article class="credit-item">'
+            f'<div><h3>{e(usage)}</h3>'
+            f'<p><a href="{e(url)}" target="_blank" rel="noopener">{e(photo_id)}</a></p></div>'
+            '<div class="credit-meta"><a href="https://unsplash.com/license" target="_blank" rel="noopener">Unsplash License</a></div>'
+            "</article>"
+        )
+    return "\n".join(items)
+
 
 STRUCTURED_DATA = (
     '<script type="application/ld+json">'
@@ -486,7 +562,7 @@ STRUCTURED_DATA = (
             "@type": "Organization",
             "name": "BN Environmental Solutions",
             "url": SITE_URL,
-            "description": "Đầu tư, xây dựng và vận hành hạ tầng môi trường và năng lượng bền vững tại Việt Nam.",
+            "description": "Tư vấn, thiết kế, thi công và vận hành hệ thống xử lý nước thải công nghiệp, sinh hoạt và y tế tại Việt Nam.",
             "email": CONTACT["email"],
             "telephone": "+84 24 6294 3999",
             "address": {
@@ -532,6 +608,8 @@ def build() -> None:
         "projects_grid": "\n".join(project_card(p) for p in PROJECTS),
         "news_tabs": news_tabs(),
         "news_grid": "\n".join(news_card(n) for n in NEWS),
+        "credits_commons": credits_commons(),
+        "credits_unsplash": credits_unsplash(),
     }
 
     token_re = re.compile(r"\{\{\s*([\w]+)\s*\}\}")
