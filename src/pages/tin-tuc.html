@@ -1,0 +1,69 @@
+<section class="page-hero">
+  <div class="page-hero__bg">
+    <img src="assets/img/photos/news-solar.webp" alt="" width="1200" height="800">
+  </div>
+  <div class="container">
+    <div class="page-hero__inner">
+      <nav class="breadcrumbs" aria-label="Đường dẫn">
+        <a href="index.html">Trang chủ</a>
+        <svg class="icon" aria-hidden="true"><use href="#icon-chevron-right"></use></svg>
+        <span>Tin tức</span>
+      </nav>
+      <p class="eyebrow">Tin tức &amp; sự kiện</p>
+      <h1>Câu chuyện từ <em>công trường</em> và phòng họp.</h1>
+      <p>Những cập nhật về dự án, hội thảo công nghệ và hoạt động hợp tác của BN Environmental Solutions trên khắp Việt Nam.</p>
+    </div>
+  </div>
+</section>
+
+<section class="page-section">
+  <div class="container">
+    {{news_tabs}}
+    <p class="project-count-note">
+      <span data-filter-status="news">Hiển thị 12 / 12 bài viết</span>
+      <span>Chọn bài viết để đọc nội dung đầy đủ.</span>
+    </p>
+    <div class="news-grid" data-filter-items="news">
+      {{news_grid}}
+    </div>
+    <div class="empty-state" data-filter-empty="news" hidden>
+      Chưa có bài viết nào trong mục này. <a href="tin-tuc.html">Xem tất cả tin tức</a>.
+    </div>
+  </div>
+</section>
+
+<dialog class="modal" id="news-modal" aria-labelledby="news-modal-title">
+  <button class="modal__close" type="button" data-close-dialog aria-label="Đóng hộp thoại">
+    <svg class="icon" aria-hidden="true"><use href="#icon-close"></use></svg>
+  </button>
+  <div class="modal__scroll">
+    <div class="modal__media" data-modal-media>
+      <img src="assets/img/photos/news-solar.webp" alt="" width="1200" height="800">
+    </div>
+    <div class="modal__body">
+      <div class="modal__meta" data-modal-meta></div>
+      <h2 id="news-modal-title" data-modal-title></h2>
+      <div data-modal-text></div>
+      <div class="modal-actions">
+        <a class="btn btn--primary btn--sm" href="lien-he.html">Liên hệ với BN
+          <svg class="icon" aria-hidden="true"><use href="#icon-arrow-right"></use></svg>
+        </a>
+        <button class="btn btn--outline btn--sm" type="button" data-close-dialog>Đóng</button>
+      </div>
+    </div>
+  </div>
+</dialog>
+
+<section class="cta">
+  <div class="container cta__inner" data-reveal>
+    <p class="eyebrow">Đăng ký nhận tin</p>
+    <h2>Muốn cập nhật những dự án <em>mới nhất</em>?</h2>
+    <p>Gửi email cho chúng tôi để nhận thông tin về dự án, hội thảo công nghệ và cơ hội hợp tác.</p>
+    <div class="cta__actions">
+      <a class="btn btn--primary btn--lg" href="mailto:info@bnenvironmental.vn?subject=%C4%90%C4%83ng%20k%C3%BD%20nh%E1%BA%ADn%20tin%20BN">Gửi email đăng ký
+        <svg class="icon" aria-hidden="true"><use href="#icon-mail"></use></svg>
+      </a>
+      <a class="btn btn--ghost btn--lg" href="lien-he.html">Liên hệ</a>
+    </div>
+  </div>
+</section>

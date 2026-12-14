@@ -1,0 +1,70 @@
+<section class="page-hero">
+  <div class="page-hero__bg">
+    <img src="assets/img/photos/proj-bentre.webp" alt="" width="1100" height="800">
+  </div>
+  <div class="container">
+    <div class="page-hero__inner">
+      <nav class="breadcrumbs" aria-label="Đường dẫn">
+        <a href="index.html">Trang chủ</a>
+        <svg class="icon" aria-hidden="true"><use href="#icon-chevron-right"></use></svg>
+        <span>Dự án</span>
+      </nav>
+      <p class="eyebrow">Dự án</p>
+      <h1>Những công trình đang góp phần <em>đổi thay địa phương</em>.</h1>
+      <p>Từ lò đốt rác vận hành liên tục đến những cánh đồng điện gió và nhà máy nước sạch — mỗi dự án là một bước tiến cụ thể cho hạ tầng môi trường Việt Nam.</p>
+    </div>
+  </div>
+</section>
+
+<section class="page-section">
+  <div class="container">
+    {{project_filters}}
+    <p class="project-count-note">
+      <span data-filter-status="projects">Hiển thị 12 / 12 dự án</span>
+      <span>Chọn thẻ lĩnh vực để lọc, chọn dự án để xem chi tiết.</span>
+    </p>
+    <div class="project-grid" data-filter-items="projects">
+      {{projects_grid}}
+    </div>
+    <div class="empty-state" data-filter-empty="projects" hidden>
+      Chưa có dự án nào trong lĩnh vực này. <a href="lien-he.html">Liên hệ để trao đổi về dự án của bạn</a>.
+    </div>
+  </div>
+</section>
+
+<dialog class="modal" id="project-modal" aria-labelledby="project-modal-title">
+  <button class="modal__close" type="button" data-close-dialog aria-label="Đóng hộp thoại">
+    <svg class="icon" aria-hidden="true"><use href="#icon-close"></use></svg>
+  </button>
+  <div class="modal__scroll">
+    <div class="modal__media" data-modal-media>
+      <img src="assets/img/photos/proj-omon.webp" alt="" width="1100" height="800">
+    </div>
+    <div class="modal__body">
+      <div class="modal__meta" data-modal-meta></div>
+      <h2 id="project-modal-title" data-modal-title></h2>
+      <div data-modal-text></div>
+      <dl class="modal-facts" data-modal-facts></dl>
+      <div class="modal-actions">
+        <a class="btn btn--primary btn--sm" href="lien-he.html">Trao đổi về dự án
+          <svg class="icon" aria-hidden="true"><use href="#icon-arrow-right"></use></svg>
+        </a>
+        <button class="btn btn--outline btn--sm" type="button" data-close-dialog>Đóng</button>
+      </div>
+    </div>
+  </div>
+</dialog>
+
+<section class="cta">
+  <div class="container cta__inner" data-reveal>
+    <p class="eyebrow">Dự án tiếp theo có thể là của bạn</p>
+    <h2>Bạn có mặt bằng hoặc nhu cầu xử lý chất thải tại <em>địa phương</em>?</h2>
+    <p>BN cùng bạn khảo sát, lựa chọn công nghệ và lập phương án triển khai phù hợp với quy mô, ngân sách.</p>
+    <div class="cta__actions">
+      <a class="btn btn--primary btn--lg" href="lien-he.html">Gửi yêu cầu
+        <svg class="icon" aria-hidden="true"><use href="#icon-arrow-right"></use></svg>
+      </a>
+      <a class="btn btn--ghost btn--lg" href="tel:02462943999">024 6294 3999</a>
+    </div>
+  </div>
+</section>

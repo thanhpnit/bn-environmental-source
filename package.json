@@ -1,0 +1,11 @@
+{
+  "name": "bn-environmental-website",
+  "private": true,
+  "description": "BN Environmental Solutions static website — build tooling for the minified production bundle.",
+  "scripts": {
+    "build:dist": "python3 tools/build_dist.py"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  }
+}

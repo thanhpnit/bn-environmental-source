@@ -1,0 +1,134 @@
+<section class="page-hero">
+  <div class="container">
+    <div class="page-hero__inner">
+      <nav class="breadcrumbs" aria-label="Đường dẫn">
+        <a href="index.html">Trang chủ</a>
+        <svg class="icon" aria-hidden="true"><use href="#icon-chevron-right"></use></svg>
+        <span>Liên hệ</span>
+      </nav>
+      <p class="eyebrow">Liên hệ</p>
+      <h1>Hãy kể cho chúng tôi nghe về <em>dự án của bạn</em>.</h1>
+      <p>Dù bạn đang có mặt bằng, nhu cầu xử lý chất thải hay ý tưởng hợp tác, một cuộc trao đổi ngắn là bước bắt đầu. BN phản hồi trong vòng một ngày làm việc.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section section--ivory">
+  <div class="container contact-grid">
+    <div class="contact-info" data-reveal>
+      <div class="contact-item">
+        <span class="contact-item__icon">
+          <svg class="icon" aria-hidden="true"><use href="#icon-pin"></use></svg>
+        </span>
+        <div>
+          <h3>Trụ sở</h3>
+          <p>Số 8 – NO6A, Khu đô thị mới Dịch Vọng, Phường Dịch Vọng, Quận Cầu Giấy, TP Hà Nội</p>
+        </div>
+      </div>
+      <div class="contact-item">
+        <span class="contact-item__icon">
+          <svg class="icon" aria-hidden="true"><use href="#icon-phone"></use></svg>
+        </span>
+        <div>
+          <h3>Điện thoại</h3>
+          <p><a href="tel:02462943999">024 6294 3999</a></p>
+        </div>
+      </div>
+      <div class="contact-item">
+        <span class="contact-item__icon">
+          <svg class="icon" aria-hidden="true"><use href="#icon-mail"></use></svg>
+        </span>
+        <div>
+          <h3>Email</h3>
+          <p><a href="mailto:info@bnenvironmental.vn">info@bnenvironmental.vn</a></p>
+        </div>
+      </div>
+      <div class="contact-item">
+        <span class="contact-item__icon">
+          <svg class="icon" aria-hidden="true"><use href="#icon-clock"></use></svg>
+        </span>
+        <div>
+          <h3>Giờ làm việc</h3>
+          <p>Thứ Hai – Thứ Sáu, 08:00 – 17:30</p>
+        </div>
+      </div>
+      <div class="contact-map">
+        <figure class="contact-map__canvas">
+          <img src="assets/img/photos/map-hanoi.webp" alt="Bản đồ khu vực Dịch Vọng, Cầu Giấy, Hà Nội" width="1120" height="630" loading="lazy">
+          <span class="contact-map__pin" style="left: {{map_x}}%; top: {{map_y}}%;" aria-hidden="true">
+            <span class="contact-map__pulse"></span>
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0z" fill="currentColor"/>
+              <circle cx="12" cy="10" r="3" fill="#fbf9f4"/>
+            </svg>
+          </span>
+          <figcaption class="contact-map__tag">BN Environmental Solutions<br>Số 8 – NO6A, Dịch Vọng, Cầu Giấy</figcaption>
+          <span class="contact-map__attrib">© <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a></span>
+        </figure>
+        <a class="contact-map__link" href="https://www.google.com/maps/search/?api=1&amp;query=S%E1%BB%91%208%20NO6A%2C%20D%E1%BB%8Bch%20V%E1%BB%8Dng%2C%20C%E1%BA%A7u%20Gi%E1%BA%A5y%2C%20H%C3%A0%20N%E1%BB%99i" target="_blank" rel="noopener">
+          <span>Mở vị trí trong Google Maps</span>
+          <svg class="icon" aria-hidden="true"><use href="#icon-arrow-up-right"></use></svg>
+        </a>
+      </div>
+    </div>
+
+    <div class="form-card" data-reveal style="--reveal-delay:100ms">
+      <h2>Gửi yêu cầu</h2>
+      <p>Điền thông tin bên dưới. Các trường có dấu <span class="req">*</span> là bắt buộc.</p>
+      <form class="form-grid" data-contact-form novalidate>
+        <div class="field">
+          <label for="name">Họ và tên <span class="req">*</span></label>
+          <input id="name" name="name" type="text" autocomplete="name" placeholder="Nguyễn Văn A" required aria-describedby="name-error">
+          <span class="field__error" id="name-error"></span>
+        </div>
+        <div class="field">
+          <label for="org">Cơ quan / Đơn vị</label>
+          <input id="org" name="org" type="text" autocomplete="organization" placeholder="UBND huyện, doanh nghiệp…">
+        </div>
+        <div class="field">
+          <label for="email">Email <span class="req">*</span></label>
+          <input id="email" name="email" type="email" autocomplete="email" placeholder="ten@donvi.vn" required aria-describedby="email-error">
+          <span class="field__error" id="email-error"></span>
+        </div>
+        <div class="field">
+          <label for="phone">Số điện thoại</label>
+          <input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="09xx xxx xxx" aria-describedby="phone-error">
+          <span class="field__error" id="phone-error"></span>
+        </div>
+        <div class="field field--full">
+          <label for="topic">Lĩnh vực quan tâm</label>
+          <select id="topic" name="topic">
+            <option value="">Chọn lĩnh vực</option>
+            <option>Điện - Năng lượng</option>
+            <option>Xử lý rác thải</option>
+            <option>Truyền thông</option>
+            <option>Nước &amp; Nước thải</option>
+            <option>Khác</option>
+            <option>Tuyển dụng</option>
+          </select>
+        </div>
+        <div class="field field--full">
+          <label for="message">Nội dung <span class="req">*</span></label>
+          <textarea id="message" name="message" placeholder="Mô tả ngắn về nhu cầu, địa điểm và quy mô dự án…" required aria-describedby="message-error"></textarea>
+          <span class="field__error" id="message-error"></span>
+        </div>
+        <div class="field field--full">
+          <label class="field-check" for="consent">
+            <input type="checkbox" id="consent" name="consent" required aria-describedby="consent-error">
+            <span>Tôi đồng ý để BN Environmental Solutions liên hệ lại theo thông tin đã cung cấp.</span>
+          </label>
+          <span class="field__error" id="consent-error"></span>
+        </div>
+        <div class="field field--full">
+          <div class="form-actions">
+            <button class="btn btn--primary btn--lg" type="submit">Gửi yêu cầu
+              <svg class="icon" aria-hidden="true"><use href="#icon-send"></use></svg>
+            </button>
+            <span class="form-note">Biểu mẫu sẽ mở ứng dụng email của bạn với nội dung soạn sẵn để gửi tới BN.</span>
+          </div>
+          <div class="form-status" data-form-status role="status" aria-live="polite"></div>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
