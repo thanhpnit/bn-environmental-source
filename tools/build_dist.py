@@ -23,6 +23,7 @@ IMAGE_FILES = [
     "favicon.png",
     "icon-192.png",
     "apple-touch-icon.png",
+    "og-cover.jpg",
 ]
 # Build-time only: source map artwork, inline SVG map and marker metadata.
 IMAGE_EXCLUDE = {"logo-mark.png", "vietnam-map.svg"}

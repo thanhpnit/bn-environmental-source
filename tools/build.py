@@ -556,7 +556,7 @@ def build() -> None:
         mapping = {
             "title": e(page["title"]),
             "description": e(page["description"]),
-            "og_image": SITE_URL + page["og_image"],
+            "og_image": SITE_URL + "assets/img/og-cover.jpg",
             "canonical": canonical,
             "preload": page["preload"],
             "body_class": page["body_class"],
