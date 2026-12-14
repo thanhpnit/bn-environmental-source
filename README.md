@@ -1,5 +1,9 @@
 # BN Environmental Solutions — website
 
+**Link gửi khách:** https://thanhpnit.github.io/bn-environmental-web/
+
+Quy trình xuất bản (repo private cho mã nguồn, repo public chỉ chứa bản build minify) nằm trong [DEPLOY.md](DEPLOY.md).
+
 Bản dựng lại theo cấu trúc nội dung của `ecotech.vn` với nhận diện **BN Environmental Solutions** (logo do khách hàng cung cấp) và giao diện được thiết kế lại hoàn toàn: tông xanh rừng – đồng – ngà, font Playfair Display + Be Vietnam Pro, bố cục editorial, ảnh nền tông trầm.
 
 Trang tĩnh, không phụ thuộc framework hay CDN. Mọi font, ảnh, bản đồ đều nằm trong thư mục `assets/`.
@@ -95,6 +99,12 @@ Màu sắc, font, khoảng cách sửa ở đầu `assets/css/style.css` (`:root
 - **Bản đồ trang chủ**: file `assets/img/vietnam-map.svg` từ bộ `VictorCazanave/svg-maps` (nguồn simplemaps/amCharts), dùng nội tuyến; không cần mạng.
 - **Bản đồ liên hệ**: tile © OpenStreetMap contributors (đã ghi nguồn trên trang), ảnh tĩnh lưu cục bộ; nút "Mở vị trí trong Google Maps" dẫn ra ngoài.
 - **Ảnh**: Unsplash (giấy phép Unsplash), danh sách ID trong `tools/fetch_photos.py`; ảnh minh hoạ, không phải công trình thật của BN.
+
+## Bản production & xuất bản
+
+- `python3 tools/build_dist.py` tạo `dist/` chỉ gồm bản public đã minify (HTML/CSS/JS không sourcemap, ảnh, font, bản đồ) — không chứa `src/`, `tools/`, README hay dữ liệu nội bộ. Cần `npm install` một lần để có esbuild.
+- `python3 tools/publish_public.py` build lại site, đồng bộ đúng nội dung `dist/` sang repo public `thanhpnit/bn-environmental-web` (GitHub Pages) rồi push. Link công khai và các lưu ý về mức độ che mã xem trong [DEPLOY.md](DEPLOY.md).
+- Khi đổi domain hoặc đổi tên repo public, cập nhật `SITE_URL` trong `tools/build.py` (canonical/OG) và `OWNER`/`PUBLIC_REPO` trong `tools/publish_public.py`.
 
 ## Ghi chú kỹ thuật
 

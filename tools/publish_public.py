@@ -63,12 +63,19 @@ def main() -> None:
 
         run(["git", "add", "-A"], cwd=target)
         status = run(["git", "status", "--porcelain"], cwd=target, capture=True).stdout.strip()
-        if not status:
-            print("public site is already up to date.")
-        else:
+        if status:
             print("3/3 pushing public site…")
-            run(["git", "commit", "-m", "Update production site"], cwd=target)
+            run(
+                [
+                    "git", "-c", "user.name=thanhpnit",
+                    "-c", "user.email=thanhpnit@users.noreply.github.com",
+                    "commit", "-m", "Update production site",
+                ],
+                cwd=target,
+            )
             run(["git", "push", "origin", "HEAD:main"], cwd=target)
+        else:
+            print("public site is already up to date.")
 
     print(f"Published: {PAGES_URL}")
 

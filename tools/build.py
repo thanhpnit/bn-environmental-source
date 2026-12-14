@@ -25,6 +25,8 @@ from content import (
 ROOT = Path(__file__).resolve().parent.parent
 SRC = ROOT / "src"
 YEAR = date.today().year
+# Public origin of the production site (used for canonical + social preview tags).
+SITE_URL = "https://thanhpnit.github.io/bn-environmental-web/"
 
 CONTACT = {
     "legal_name": "Công ty Cổ phần BN Environmental Solutions",
@@ -483,6 +485,7 @@ STRUCTURED_DATA = (
             "@context": "https://schema.org",
             "@type": "Organization",
             "name": "BN Environmental Solutions",
+            "url": SITE_URL,
             "description": "Đầu tư, xây dựng và vận hành hạ tầng môi trường và năng lượng bền vững tại Việt Nam.",
             "email": CONTACT["email"],
             "telephone": "+84 24 6294 3999",
@@ -549,10 +552,12 @@ def build() -> None:
     for page in PAGES:
         body_src = (SRC / "pages" / page["src"]).read_text(encoding="utf-8")
         body = substitute(body_src, shared, page["src"])
+        canonical = SITE_URL if page["out"] == "index.html" else SITE_URL + page["out"]
         mapping = {
             "title": e(page["title"]),
             "description": e(page["description"]),
-            "og_image": page["og_image"],
+            "og_image": SITE_URL + page["og_image"],
+            "canonical": canonical,
             "preload": page["preload"],
             "body_class": page["body_class"],
             "header": render_header(page["nav"]),
